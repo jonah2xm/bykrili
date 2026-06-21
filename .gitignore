@@ -1,0 +1,10 @@
+# Frontend ignores
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Backend ignores
+backend/node_modules/
+backend/venv/
+backend/.env
+backend/target/
